@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الخليفة - مرجع القوانين</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- شريط التنقل -->
+  <nav class="navbar">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="#criminal">⚖️ قسم المواد الجنائية</a>
+    <a href="#civil">📑 قسم مواد قانون الخدمة المدنية</a>
+  </nav>
+
+  <header class="header">
+    <h1>الخليفة - مرجع القوانين</h1>
+  </header>
+
+  <main class="container">
+    <!-- مربع البحث -->
+    <input type="text" id="search" placeholder="ابحث عن مادة..." onkeyup="searchFunction()">
+
+    <!-- قسم المواد الجنائية -->
+    <section id="criminal" class="card">
+      <h2>⚖️ قسم المواد الجنائية</h2>
+      <ul id="criminal-list">
+        <li><a href="articles/criminal_01.html">المادة الجنائية 1</a></li>
+        <li><a href="articles/criminal_02.html">المادة الجنائية 2</a></li>
+        <!-- ... لحد المادة 20 -->
+        <li><a href="articles/criminal_20.html">المادة الجنائية 20</a></li>
+      </ul>
+    </section>
+
+    <!-- قسم الخدمة المدنية -->
+    <section id="civil" class="card">
+      <h2>📑 قسم مواد قانون الخدمة المدنية</h2>
+      <ul id="civil-list">
+        <li><a href="articles/civil_01.html">المادة المدنية 1</a></li>
+        <li><a href="articles/civil_02.html">المادة المدنية 2</a></li>
+        <!-- ... لحد المادة 20 -->
+        <li><a href="articles/civil_20.html">المادة المدنية 20</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © 2025 - موقع الخليفة للقوانين
+  </footer>
+
+  <script>
+    function searchFunction() {
+      let input = document.getElementById("search").value.toLowerCase();
+      let lists = document.querySelectorAll("ul");
+      lists.forEach(list => {
+        let items = list.getElementsByTagName("li");
+        for (let i = 0; i < items.length; i++) {
+          let a = items[i].getElementsByTagName("a")[0];
+          if (a.innerHTML.toLowerCase().indexOf(input) > -1) {
+            items[i].style.display = "";
+          } else {
+            items[i].style.display = "none";
+          }
+        }
+      });
+    }
+  </script>
+</body>
+</html>
