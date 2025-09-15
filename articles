@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>المادة الجنائية 1</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="../index.html">🏠 الرئيسية</a>
+    <a href="../index.html#criminal">⚖️ قسم المواد الجنائية</a>
+    <a href="../index.html#civil">📑 قسم مواد قانون الخدمة المدنية</a>
+  </nav>
+
+  <main class="container">
+    <div class="card">
+      <h1>المادة الجنائية 1</h1>
+      <h3>النص</h3>
+      <p>هنا نص المادة الجنائية 1.</p>
+
+      <h3>الشرح</h3>
+      <p>شرح موسع للمادة مع الأمثلة.</p>
+
+      <h3>الأحكام المتعلقة</h3>
+      <p>📄 <a href="../assets/docs/judgments/criminal_01.pdf">تحميل الحكم الكامل (PDF)</a></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    © 2025 - موقع الخليفة للقوانين
+  </footer>
+</body>
+</html>
